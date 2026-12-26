@@ -12,8 +12,9 @@ I am a university student from The Federated States of Micronesia, Chuuk.
 
 - 🔭 Goal: To understand... the world a little better every day, one subject at a time.
 -  🌱 I'm a beginner on GitHub, learning by doing: small experiments, AI notebooks, and lots of trial and error.
--  ⚡ Fun facts: I am 21 years old & I love tinkering with AI tools. 🤖
-  🌏 Coming from Chuuk, I get excited about using technology to stay curious and connected to the wider world.
+-  ⚡ I am 21 years old.
+-  🤖 I love tinkering with AI tools.
+-  🌏 Coming from Chuuk, I get excited about using technology to stay curious and connected to the wider world.
 
 ## 📫 How to reach me
 
