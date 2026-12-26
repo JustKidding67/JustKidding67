@@ -16,10 +16,8 @@ I am a university student from The Federated States of Micronesia, Chuuk.
 - 🤖 I love tinkering with AI tools, from Colab notebooks to Google AI Studio, mostly to see what I can teach myself next.
 - 🌏 Coming from Chuuk, I get excited about using technology to stay curious and connected to the wider world.
 
-<div align="center">
-
 ## 📫 How to reach me
 
-**Instagram:** javier.kjk &nbsp;|&nbsp; **GitHub:** https://github.com/JustKidding67 &nbsp;|&nbsp; **Email:** joikaminaga@gmail.com
+**Instagram:** @javier.kjk &nbsp;|&nbsp; **GitHub:** https://github.com/JustKidding67 &nbsp;|&nbsp; **Email:** joikaminaga@gmail.com
 
 </div>
